@@ -6,7 +6,7 @@
   <parent>
     <groupId>org.sitenetsoft</groupId>
     <artifactId>quarkus-seo-parent</artifactId>
-    <version>0.1.0-SNAPSHOT</version>
+    <version>0.1.0</version>
   </parent>
   <artifactId>quarkus-seo-integration-tests</artifactId>
   <name>SEO - Integration Tests</name>

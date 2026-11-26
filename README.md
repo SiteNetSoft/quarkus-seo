@@ -5,7 +5,7 @@
 A [Quarkus](https://quarkus.io/) extension that adds search engine and social media output to a web application. It
 writes meta tags and [JSON-LD](https://json-ld.org/) into the page head. It serves a sitemap and a robots.txt. You add
 the extension, set the site URL and put one tag in your base template. Every part accepts configuration, a replacement
-bean or a switch. Status: pre-release. No artifact is on Maven Central yet.
+bean or a switch.
 
 ## Features
 
@@ -33,14 +33,14 @@ Add the extension to your Quarkus application.
 <dependency>
     <groupId>org.sitenetsoft</groupId>
     <artifactId>quarkus-seo</artifactId>
-    <version>0.1.0-SNAPSHOT</version>
+    <version>0.1.0</version>
 </dependency>
 ```
 
 #### Gradle
 
 ```kotlin
-implementation("org.sitenetsoft:quarkus-seo:0.1.0-SNAPSHOT")
+implementation("org.sitenetsoft:quarkus-seo:0.1.0")
 ```
 
 ### Set Up a Site
@@ -132,7 +132,7 @@ Read the [full documentation](docs/modules/ROOT/pages/index.adoc) for these guid
 
 | Extension Version | Quarkus Version | Java Version |
 |---|---|---|
-| 0.1.0-SNAPSHOT | 3.40.1 | 21 or later |
+| 0.1.0 | 3.40.1 | 21 or later |
 
 ## License
 
